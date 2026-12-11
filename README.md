@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-With its vector database at the core, Pinecone is the leading knowledge platform for building accurate, secure, and scalable AI applications. The Pinecone APIs cover Database (vector storage and search), Inference (embeddings and reranking), Assistant (RAG over documents), and Admin (organization and project management).
+Pinecone provides a fully managed vector database and similarity search service designed for AI applications. It enables developers to store, index, and query high‑dimensional vectors at scale, supporting use‑cases such as semantic search, recommendation, and retrieval‑augmented generation. The platform offers APIs for managing indexes, performing upserts and queries, handling namespaces, and integrating inference models, all with built‑in security, monitoring, and multi‑tenant isolation.
 
 **Areas:** Vector Search · Artificial Intelligence · Embeddings · RAG · Database · A2A
 
@@ -72,27 +72,36 @@ With its vector database at the core, Pinecone is the leading knowledge platform
 
 Everything profiled for Pinecone is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pinecone/](https://apis.io/providers/pinecone/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (24)
 
 - [Pinecone API Keys API](https://apis.io/apis/pinecone/pinecone-api-keys-api/) — Actions that manage API Keys.
 - [Pinecone Bulk Operations API](https://apis.io/apis/pinecone/pinecone-bulk-operations-api/) — The Bulk Operations API from Pinecone — 2 operation(s) for bulk operations.
 - [Pinecone Inference API](https://apis.io/apis/pinecone/pinecone-inference-api/) — Model inference
-- [Pinecone Manage Assistants API](https://apis.io/apis/pinecone/pinecone-manage-assistants-api/) — Actions that manage Assistants
 - [Pinecone Manage Indexes API](https://apis.io/apis/pinecone/pinecone-manage-indexes-api/) — Actions that manage indexes
 - [Pinecone Namespace Operations API](https://apis.io/apis/pinecone/pinecone-namespace-operations-api/) — The Namespace Operations API from Pinecone — 2 operation(s) for namespace operations.
 - [Pinecone Organizations API](https://apis.io/apis/pinecone/pinecone-organizations-api/) — Actions that manage organizations.
 - [Pinecone Projects API](https://apis.io/apis/pinecone/pinecone-projects-api/) — Actions that manage projects.
 - [Pinecone Vector Operations API](https://apis.io/apis/pinecone/pinecone-vector-operations-api/) — The Vector Operations API from Pinecone — 10 operation(s) for vector operations.
+- [Pinecone Auth API](https://apis.io/apis/pinecone/pinecone-auth-api/) — Login and identity.
+- [Pinecone Connectors API](https://apis.io/apis/pinecone/pinecone-connectors-api/) — Project-level links to external source providers (Box, ...). Linked via OAuth or an API key, then used to import source documents into a context.
+- [Pinecone Contexts API](https://apis.io/apis/pinecone/pinecone-contexts-api/) — A context is sources + a manifest. Curate it explicitly before querying.
+- [Pinecone Curation API](https://apis.io/apis/pinecone/pinecone-curation-api/) — Curate workflow trigger, curation ledger, and version-pin primitives.
+- [Pinecone Invites API](https://apis.io/apis/pinecone/pinecone-invites-api/) — Actions that manage invites. An invite's role bindings are first-class and appear in the Role Bindings endpoints with `principal_type=invite`.
+- [Pinecone Knowledge API](https://apis.io/apis/pinecone/pinecone-knowledge-api/) — Read-only browse of curated knowledge (chunks + artifacts).
+- [Pinecone Manifest API](https://apis.io/apis/pinecone/pinecone-manifest-api/) — Manifest templates and the per-context manifest.
+- [Pinecone Project API](https://apis.io/apis/pinecone/pinecone-project-api/) — The active Pinecone project and its disclosure state.
+- [Pinecone Query API](https://apis.io/apis/pinecone/pinecone-query-api/) — The unified KnowQL Query API: run a query turn (`/query`), fetch a turn (`/queries/{id}`), inspect its trace, manage feedback, comparison flags, and…
+- [Pinecone Role Bindings API](https://apis.io/apis/pinecone/pinecone-role-bindings-api/) — Actions that manage role bindings.
+- [Pinecone Service Accounts API](https://apis.io/apis/pinecone/pinecone-service-accounts-api/) — Actions that manage service accounts. Role bindings are not included in service account responses; use the Role Bindings endpoints to view them.
+- [Pinecone Source Files API](https://apis.io/apis/pinecone/pinecone-source-files-api/) — Per-context source imports (upload, connector, public repo) and the source file tree.
+- [Pinecone Task Files API](https://apis.io/apis/pinecone/pinecone-task-files-api/) — Read, list, and delete files from live or archived task containers.
+- [Pinecone Tasks API](https://apis.io/apis/pinecone/pinecone-tasks-api/) — Top-level, project-owned task records for every workflow (optimize, curate, search, work, explore, profile, import, pack, restore, groom).
+- [Pinecone Users API](https://apis.io/apis/pinecone/pinecone-users-api/) — Actions that manage users. Role bindings are not included in user responses; use the Role Bindings endpoints to view them.
+- [Pinecone Manage Assistants API](https://apis.io/apis/pinecone/pinecone-manage-assistants-api/) — Actions that manage Assistants
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/pinecone/](https://apis.io/graphqls/pinecone/pinecone-graphql/)
 
 #### MCP servers (1)
 
@@ -106,19 +115,25 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Pinecone Agentic Access](https://apis.io/agentic-access/pinecone/pinecone-agentic-access/)
 
-#### JSON Schema (136)
+#### JSON Schema (188)
 
 The data models the API reads and writes.
 
 - [APIKey](https://apis.io/schemas/pinecone/pinecone-apikey/)
+- [APIKeyWithSecret](https://apis.io/schemas/pinecone/pinecone-apikey-with-secret/)
 - [APIKeyWithSecret](https://apis.io/schemas/pinecone/pinecone-apikeywithsecret/)
 - [Assistant](https://apis.io/schemas/pinecone/pinecone-assistant/)
+- [AssistantFileModel](https://apis.io/schemas/pinecone/pinecone-assistant-file-model/)
 - [AssistantFileModel](https://apis.io/schemas/pinecone/pinecone-assistantfilemodel/)
+- [BackupModel](https://apis.io/schemas/pinecone/pinecone-backup-model/)
 - [BackupList](https://apis.io/schemas/pinecone/pinecone-backuplist/)
 - [BackupModel](https://apis.io/schemas/pinecone/pinecone-backupmodel/)
 - [BYOC](https://apis.io/schemas/pinecone/pinecone-byocspec/)
 - [BYOC](https://apis.io/schemas/pinecone/pinecone-byocspecresponse/)
+- [CancelImportResponse](https://apis.io/schemas/pinecone/pinecone-cancel-import-response/)
 - [CancelImportResponse](https://apis.io/schemas/pinecone/pinecone-cancelimportresponse/)
+- [ChatModel](https://apis.io/schemas/pinecone/pinecone-chat-model/)
+- [ChatRequest](https://apis.io/schemas/pinecone/pinecone-chat-request/)
 - [ChatCompletionModel](https://apis.io/schemas/pinecone/pinecone-chatcompletionmodel/)
 - [ChatModel](https://apis.io/schemas/pinecone/pinecone-chatmodel/)
 - [ChatRequest](https://apis.io/schemas/pinecone/pinecone-chatrequest/)
@@ -127,21 +142,21 @@ The data models the API reads and writes.
 - [CitationModel](https://apis.io/schemas/pinecone/pinecone-citationmodel/)
 - [CollectionList](https://apis.io/schemas/pinecone/pinecone-collectionlist/)
 - [CollectionModel](https://apis.io/schemas/pinecone/pinecone-collectionmodel/)
+- [ConfigureIndexRequest](https://apis.io/schemas/pinecone/pinecone-configure-index-request/)
 - [ConfigureIndexRequest](https://apis.io/schemas/pinecone/pinecone-configureindexrequest/)
-- [ContextModel](https://apis.io/schemas/pinecone/pinecone-contextmodel/)
-- [ContextOptionsModel](https://apis.io/schemas/pinecone/pinecone-contextoptionsmodel/)
-- [ContextRequest](https://apis.io/schemas/pinecone/pinecone-contextrequest/)
-- [CreateAPIKeyRequest](https://apis.io/schemas/pinecone/pinecone-createapikeyrequest/)
-- [CreateBackupRequest](https://apis.io/schemas/pinecone/pinecone-createbackuprequest/)
-- [CreateCollectionRequest](https://apis.io/schemas/pinecone/pinecone-createcollectionrequest/)
-- [CreateIndexForModelRequest](https://apis.io/schemas/pinecone/pinecone-createindexformodelrequest/)
-- …and 111 more published on APIs.io
+- …and 163 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
 - [Pinecone Structure](https://apis.io/json-structure/pinecone/pinecone-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pinecone Context](https://apis.io/jsonld/pinecone/pinecone-context/)
 
 #### Vocabulary (1)
 
@@ -203,11 +218,26 @@ Postman and Open Collection request collections.
 - [Pinecone Admin API Keys Projects API](https://apis.io/collections/pinecone/postman-pinecone-projects-api/)
 - [Pinecone Admin API Keys Vector Operations API](https://apis.io/collections/pinecone/postman-pinecone-vector-operations-api/)
 
-#### Governance rules (1)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Pinecone Api Keys Api Phrasing Overlay](https://apis.io/overlays/pinecone/pinecone-api-keys-api-phrasing-overlay/)
+- [Pinecone Bulk Operations Api Phrasing Overlay](https://apis.io/overlays/pinecone/pinecone-bulk-operations-api-phrasing-overlay/)
+- [Pinecone Inference Api Phrasing Overlay](https://apis.io/overlays/pinecone/pinecone-inference-api-phrasing-overlay/)
+- [Pinecone Manage Assistants Api Phrasing Overlay](https://apis.io/overlays/pinecone/pinecone-manage-assistants-api-phrasing-overlay/)
+- [Pinecone Manage Indexes Api Phrasing Overlay](https://apis.io/overlays/pinecone/pinecone-manage-indexes-api-phrasing-overlay/)
+- [Pinecone Namespace Operations Api Phrasing Overlay](https://apis.io/overlays/pinecone/pinecone-namespace-operations-api-phrasing-overlay/)
+- [Pinecone Organizations Api Phrasing Overlay](https://apis.io/overlays/pinecone/pinecone-organizations-api-phrasing-overlay/)
+- [Pinecone Projects Api Phrasing Overlay](https://apis.io/overlays/pinecone/pinecone-projects-api-phrasing-overlay/)
+- [Pinecone Vector Operations Api Phrasing Overlay](https://apis.io/overlays/pinecone/pinecone-vector-operations-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Pinecone — jsonschema rules](https://apis.io/rules/pinecone/pinecone-jsonschema-spectral-rules/)
+- [Pinecone API Rules](https://apis.io/rules/pinecone/pinecone-rules/)
 
 #### Security (3)
 
@@ -217,11 +247,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Pinecone Domain Security](https://apis.io/security/pinecone/pinecone-domain-security/)
 - [Pinecone Trust Center](https://apis.io/security/pinecone/pinecone-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Pinecone Plans Pricing](https://apis.io/plans/pinecone/pinecone-plans-pricing/)
+- [Pinecone Price Estimates](https://apis.io/plans/pinecone/pinecone-price-estimates/)
 
 #### Rate limits (1)
 
@@ -246,24 +277,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://docs.pinecone.io/release-notes/2024)
 - [Blog](https://www.pinecone.io/blog/)
 - [Security](https://www.pinecone.io/security/)
+- [Compliance](https://www.pinecone.io/security/)
 - [Terms of service](https://www.pinecone.io/legal/)
 - [Privacy policy](https://www.pinecone.io/privacy/)
+- [GitHub](https://github.com/pinecone-io)
 - [Status](https://status.pinecone.io/)
 
 ## API Evangelist rating
 
-**Kin Score 59.2** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.6** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 80.8 |
-| Contract quality | 58.5 |
+| Discoverability | 81.7 |
+| Contract quality | 66.4 |
 | Contract governance | 9.8 |
-| Operational transparency | 55.3 |
+| Operational transparency | 50.0 |
 | Developer ergonomics | 44.0 |
-| Access clarity | 77.6 |
+| Access clarity | 83.0 |
 
-**Agent readiness 42.0** — agent-ready (gated down from agent-native)
+**Agent readiness 46.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -281,13 +314,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | flavored (partial credit) |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 

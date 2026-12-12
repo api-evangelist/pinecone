@@ -72,7 +72,7 @@ Pinecone provides a fully managed vector database and similarity search service 
 
 Everything profiled for Pinecone is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pinecone/](https://apis.io/providers/pinecone/)** — or go straight to one of the APIs or properties below.
 
-### APIs (24)
+### APIs (27)
 
 - [Pinecone API Keys API](https://apis.io/apis/pinecone/pinecone-api-keys-api/) — Actions that manage API Keys.
 - [Pinecone Bulk Operations API](https://apis.io/apis/pinecone/pinecone-bulk-operations-api/) — The Bulk Operations API from Pinecone — 2 operation(s) for bulk operations.
@@ -97,6 +97,9 @@ Everything profiled for Pinecone is published on APIs.io rather than in this rep
 - [Pinecone Task Files API](https://apis.io/apis/pinecone/pinecone-task-files-api/) — Read, list, and delete files from live or archived task containers.
 - [Pinecone Tasks API](https://apis.io/apis/pinecone/pinecone-tasks-api/) — Top-level, project-owned task records for every workflow (optimize, curate, search, work, explore, profile, import, pack, restore, groom).
 - [Pinecone Users API](https://apis.io/apis/pinecone/pinecone-users-api/) — Actions that manage users. Role bindings are not included in user responses; use the Role Bindings endpoints to view them.
+- [Pinecone Document Operations API](https://apis.io/apis/pinecone/pinecone-document-operations-api/) — The Document Operations API from Pinecone, for document operations.
+- [Pinecone Metrics API](https://apis.io/apis/pinecone/pinecone-metrics-api/) — Operations related to evaluation metrics calculation
+- [Pinecone OAuth API](https://apis.io/apis/pinecone/pinecone-oauth-api/) — Authentication using the OAuth2 protocol.
 - [Pinecone Manage Assistants API](https://apis.io/apis/pinecone/pinecone-manage-assistants-api/) — Actions that manage Assistants
 
 ### Published properties
@@ -115,10 +118,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Pinecone Agentic Access](https://apis.io/agentic-access/pinecone/pinecone-agentic-access/)
 
-#### JSON Schema (188)
+#### JSON Schema (216)
 
 The data models the API reads and writes.
 
+- [AlignmentRequest](https://apis.io/schemas/pinecone/pinecone-alignment-request/)
+- [AlignmentResponse](https://apis.io/schemas/pinecone/pinecone-alignment-response/)
 - [APIKey](https://apis.io/schemas/pinecone/pinecone-apikey/)
 - [APIKeyWithSecret](https://apis.io/schemas/pinecone/pinecone-apikey-with-secret/)
 - [APIKeyWithSecret](https://apis.io/schemas/pinecone/pinecone-apikeywithsecret/)
@@ -142,9 +147,7 @@ The data models the API reads and writes.
 - [CitationModel](https://apis.io/schemas/pinecone/pinecone-citationmodel/)
 - [CollectionList](https://apis.io/schemas/pinecone/pinecone-collectionlist/)
 - [CollectionModel](https://apis.io/schemas/pinecone/pinecone-collectionmodel/)
-- [ConfigureIndexRequest](https://apis.io/schemas/pinecone/pinecone-configure-index-request/)
-- [ConfigureIndexRequest](https://apis.io/schemas/pinecone/pinecone-configureindexrequest/)
-- …and 163 more published on APIs.io
+- …and 191 more published on APIs.io
 
 #### JSON Structure (1)
 
